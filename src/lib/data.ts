@@ -22,7 +22,7 @@ export const projects: Project[] = [
     tech: 'Node.js + Puppeteer + AI',
     description: 'Automated resume customization, job filtering, and applying.',
     image: '/images/Internshala-automation.webp',
-    liveLink: 'https://github.com/yourusername/internshala-automation-tool',
+    liveLink: 'https://internshala-automation-tools.vercel.app/',
   },
   {
     id: 3,
@@ -61,7 +61,7 @@ export interface Experience {
 export const experiences: Experience[] = [
   {
     id: 1,
-    role: 'Frontend Intern (Incomplete)',
+    role: 'Frontend Intern',
     organization: 'College Tips Startup',
     duration: 'Summer 2025 April - May', // Adjust the duration as needed
     achievements: [
