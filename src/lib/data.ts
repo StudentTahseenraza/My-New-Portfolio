@@ -38,7 +38,7 @@ export const projects: Project[] = [
     tech: 'Next.js + Firebase',
     description: 'User auth, dynamic video content, and watchlist feature.',
     image: '/images/Netflix.webp',
-    liveLink: '/',
+    liveLink: 'https://netflix-clone-eta-flax.vercel.app/',
   },
   {
     id: 5,
