@@ -1,13 +1,16 @@
-'use client';
+"use client";
 
-import { motion } from 'framer-motion';
-import { useState } from 'react';
-import styles from './Resume.module.css';
+import { motion } from "framer-motion";
+import { useState } from "react";
+import styles from "./Resume.module.css";
 
 export default function Resume() {
   const [isModalOpen, setIsModalOpen] = useState(false);
-  const downloadUrl = 'https://drive.google.com/uc?export=download&id=1-7_yLo0zKwApV3GARgiuaWm5CBd-KBUG'; // For downloading
-  const previewUrl = 'https://drive.google.com/file/d/1-7_yLo0zKwApV3GARgiuaWm5CBd-KBUG/preview'; // For viewing
+  // New Google Drive link details
+  const downloadUrl =
+    "https://drive.google.com/uc?export=download&id=1KFaAlp0d31uof606DDjTikKoS6Hf1ZrQ"; // For downloading
+  const previewUrl =
+    "https://drive.google.com/file/d/1KFaAlp0d31uof606DDjTikKoS6Hf1ZrQ/preview"; // For viewing
 
   const sectionVariants = {
     hidden: { opacity: 0 },
